@@ -1,0 +1,6 @@
+{
+  "name": "TradingPro",
+  "description": "An interactive, institutional-grade financial charting workstation and social trading platform with real-time price feeds, custom indicators, and AI-powered technical analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

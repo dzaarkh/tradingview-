@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-surface-container-low: #171b26;
+  --color-bullish-green: #089981;
+  --color-primary-fixed-dim: #b6c4ff;
+  --color-error-container: #93000a;
+  --color-surface-container-highest: #313441;
+  --color-tertiary-fixed: #ffdbcf;
+  --color-outline: #8d90a2;
+  --color-on-secondary: #2d3137;
+  --color-surface-deep: #131722;
+  --color-on-secondary-container: #b5b8c0;
+  --color-on-tertiary-fixed: #380d00;
+  --color-on-tertiary-container: #fff4f1;
+  --color-surface-container-lowest: #0a0e19;
+  --color-secondary-fixed: #dfe2ea;
+  --color-on-primary-fixed-variant: #003ab3;
+  --color-on-secondary-fixed: #181c22;
+  --color-on-tertiary: #5b1b00;
+  --color-on-error: #690005;
+  --color-secondary-fixed-dim: #c3c6ce;
+  --color-inverse-surface: #dfe2f2;
+  --color-outline-variant: #434656;
+  --color-surface-variant: #313441;
+  --color-tertiary-fixed-dim: #ffb59a;
+  --color-on-surface-variant: #c3c5d8;
+  --color-secondary-container: #454950;
+  --color-on-surface: #dfe2f2;
+  --color-tertiary: #ffb59a;
+  --color-on-secondary-fixed-variant: #43474d;
+  --color-inverse-on-surface: #2c303c;
+  --color-surface-medium: #1e222d;
+  --color-bearish-red: #f23645;
+  --color-on-primary-container: #f7f5ff;
+  --color-surface-tint: #b6c4ff;
+  --color-surface-container: #1b1f2b;
+  --color-surface-dim: #0f131e;
+  --color-surface: #0f131e;
+  --color-tertiary-container: #c74500;
+  --color-border-subtle: #2a2e39;
+  --color-primary-container: #2962ff;
+  --color-on-background: #dfe2f2;
+  --color-on-tertiary-fixed-variant: #802a00;
+  --color-primary-fixed: #dce1ff;
+  --color-inverse-primary: #004ee8;
+  --color-secondary: #c3c6ce;
+  --color-text-muted: #787b86;
+  --color-background: #0f131e;
+  --color-primary: #b6c4ff;
+  --color-on-primary: #002780;
+  --color-on-error-container: #ffdad6;
+  --color-surface-container-high: #262a35;
+  --color-error: #ffb4ab;
+  --color-on-primary-fixed: #001550;
+  --color-surface-bright: #353945;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-surface-deep);
+}
+
+/* Custom minimal scrollbar variables for trading platform */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: var(--color-surface-deep);
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: var(--color-surface-container-highest);
+  border-radius: 9999px;
+}
+
